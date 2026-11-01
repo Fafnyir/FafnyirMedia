@@ -18,3 +18,5 @@ In-game verification: user confirmed v1.1.1 works without errors on 2026-10-03. 
 Release preparation — 2026-10-14: user requested a final release for the 120105 TOC update. Version advanced to v1.1.2; Forever 16001 and all media retained. CurseForge metadata targets 12.1.5 and 1.60.1. Offline checks passed; no new in-game confirmation.
 
 Release completed — 2026-10-14: v1.1.2 final published from caca687. Workflow 38547148574 passed, including GitHub release and CurseForge upload file 9171402. ZIP: FafnyirMedia_v1.1.2_caca687.zip. Local checks and package verification passed.
+
+Development — 2026-11-01: added static Roboto Regular from https://github.com/googlefonts/roboto (src/hinted/Roboto-Regular.ttf) and upstream LICENSE under fonts/Roboto-LICENSE.txt. Registered as `- Roboto`; now 16 media registrations. Addon version remains v1.1.2. Offline validation passed; in-game font rendering remains unverified. No release requested.

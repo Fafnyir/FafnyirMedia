@@ -1,5 +1,8 @@
 # Changelog
 
+## Unreleased
+- Add Roboto Regular as `- Roboto` in LibSharedMedia, with its Apache 2.0 license.
+
 ## v1.1.2 — 2026-10-14
 - Update Retail TOC Interface to 120105, retaining Forever 16001.
 - Update CurseForge release target to 12.1.5.
