@@ -22,3 +22,5 @@ Release completed — 2026-10-14: v1.1.2 final published from caca687. Workflow 
 Development — 2026-11-01: added static Roboto Regular from https://github.com/googlefonts/roboto (src/hinted/Roboto-Regular.ttf) and upstream LICENSE under fonts/Roboto-LICENSE.txt. Registered as `- Roboto`; now 16 media registrations. Addon version remains v1.1.2. Offline validation passed; in-game font rendering remains unverified. No release requested.
 
 Development — 2026-11-01: added Roboto SemiBold as `- Roboto SemiBold`. Static weight 600, width 100 instantiated with FontTools from Google Fonts ofl/roboto/Roboto[wdth,wght].ttf (https://github.com/google/fonts); upstream SIL OFL included as fonts/Roboto-SemiBold-OFL.txt. Original Regular and its Apache license retained. Now 17 registrations. Offline checks passed; rendering requires in-game testing.
+
+Development — 2026-11-01: user replaced the SemiBold test font with Roboto Bold. Static weight 700 from the same Google Fonts variable source, registered as `- Roboto Bold` with Roboto-Bold.ttf and Roboto-Bold-OFL.txt. Removed SemiBold asset and registration; Regular retained. Offline checks passed; in-game rendering unverified.
