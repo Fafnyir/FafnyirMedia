@@ -20,3 +20,5 @@ Release preparation — 2026-10-14: user requested a final release for the 12010
 Release completed — 2026-10-14: v1.1.2 final published from caca687. Workflow 38547148574 passed, including GitHub release and CurseForge upload file 9171402. ZIP: FafnyirMedia_v1.1.2_caca687.zip. Local checks and package verification passed.
 
 Development — 2026-11-01: added static Roboto Regular from https://github.com/googlefonts/roboto (src/hinted/Roboto-Regular.ttf) and upstream LICENSE under fonts/Roboto-LICENSE.txt. Registered as `- Roboto`; now 16 media registrations. Addon version remains v1.1.2. Offline validation passed; in-game font rendering remains unverified. No release requested.
+
+Development — 2026-11-01: added Roboto SemiBold as `- Roboto SemiBold`. Static weight 600, width 100 instantiated with FontTools from Google Fonts ofl/roboto/Roboto[wdth,wght].ttf (https://github.com/google/fonts); upstream SIL OFL included as fonts/Roboto-SemiBold-OFL.txt. Original Regular and its Apache license retained. Now 17 registrations. Offline checks passed; rendering requires in-game testing.

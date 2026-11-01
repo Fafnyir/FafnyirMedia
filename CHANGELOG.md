@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Add static Roboto SemiBold (weight 600) as `- Roboto SemiBold`, with its SIL Open Font License.
 - Add Roboto Regular as `- Roboto` in LibSharedMedia, with its Apache 2.0 license.
 
 ## v1.1.2 — 2026-10-14
