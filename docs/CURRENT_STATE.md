@@ -24,3 +24,7 @@ Development — 2026-11-01: added static Roboto Regular from https://github.com/
 Development — 2026-11-01: added Roboto SemiBold as `- Roboto SemiBold`. Static weight 600, width 100 instantiated with FontTools from Google Fonts ofl/roboto/Roboto[wdth,wght].ttf (https://github.com/google/fonts); upstream SIL OFL included as fonts/Roboto-SemiBold-OFL.txt. Original Regular and its Apache license retained. Now 17 registrations. Offline checks passed; rendering requires in-game testing.
 
 Development — 2026-11-01: user replaced the SemiBold test font with Roboto Bold. Static weight 700 from the same Google Fonts variable source, registered as `- Roboto Bold` with Roboto-Bold.ttf and Roboto-Bold-OFL.txt. Removed SemiBold asset and registration; Regular retained. Offline checks passed; in-game rendering unverified.
+
+Development — 2026-11-01: user removed both Roboto fonts. Removed Regular and Bold registrations, TTF assets, and their dedicated licenses; restored 15 media registrations. Roboto experiments above are historical only. Version remains v1.1.2; offline checks passed.
+
+Release preparation — 2026-12-02: user authorized final v1.1.3 publication with the supplied eight Interface values. Both Roboto test fonts excluded; 15 media registrations retained. CurseForge targets aligned with the TOC. Offline checks passed; no new in-game confirmation.

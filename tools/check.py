@@ -27,9 +27,9 @@ def check(baseline=False):
             if node.get('file'): reference(node.get('file'),path.parent)
     media=(ADDON/'FafnyirMedia.lua').read_text()
     assets=re.findall(r'\[\[Interface\\Addons\\FafnyirMedia\\([^\]]+)\]\]',media,re.I)
-    assert len(assets)==17, 'Review changed media registration inventory'
+    assert len(assets)==15, 'Review changed media registration inventory'
     for asset in assets: reference(asset)
-    assert 'LICENSE' in files and 'fonts/LG - LICENSE.txt' in files and 'fonts/Roboto-LICENSE.txt' in files and 'fonts/Roboto-Bold-OFL.txt' in files, 'Missing licenses'
+    assert 'LICENSE' in files and 'fonts/LG - LICENSE.txt' in files, 'Missing licenses'
     if baseline:
         expected=json.loads((ROOT/'docs/baselines/v1.1.0.json').read_text())['files']
         actual={name:hashlib.sha256(path.read_bytes()).hexdigest() for name,path in files.items()}

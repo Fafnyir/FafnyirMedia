@@ -17,7 +17,7 @@ In GitHub Actions, run **Build GitHub Release** on the desired revision. Confirm
 
 Configure repository Actions secret `CURSEFORGE_API_TOKEN` with your CurseForge upload token. GitHub authentication uses the workflow token. GitHub secrets cannot be copied out of FafnyirTools; add the token directly to this repository. No secrets belong in source control.
 
-Update `docs/RELEASE-NOTES.txt`, CHANGELOG.md, and the TOC together when a new version is authorized. Review supported game version names in the workflow when updating Interface metadata. Current upload targets are 12.1.5 and 1.60.1, matching the current TOC; this does not establish in-game compatibility.
+Update `docs/RELEASE-NOTES.txt`, CHANGELOG.md, and the TOC together when a new version is authorized. Review supported game version names in the workflow when updating Interface metadata. Current upload targets are 12.0.0, 12.0.1, 12.0.5, 12.0.7, 12.1.0, 12.1.5, 12.1.7, and 1.60.1, matching the current TOC; this does not establish in-game compatibility.
 
 If GitHub publishing succeeds but CurseForge fails, recover the exact ZIP from that GitHub release and upload it to CurseForge; do not rerun the release job and overwrite a tag.
 

@@ -1,8 +1,9 @@
 # Changelog
 
-## Unreleased
-- Add static Roboto Bold (weight 700) as `- Roboto Bold`, with its SIL Open Font License.
-- Add Roboto Regular as `- Roboto` in LibSharedMedia, with its Apache 2.0 license.
+## v1.1.3 — 2026-12-02
+- Expand the TOC Interface list to 120000, 120001, 120005, 120007, 120100, 120105, 120107, and 16001.
+- Align CurseForge game versions with the TOC.
+- Exclude both Roboto test fonts; retain the previously released media.
 
 ## v1.1.2 — 2026-10-14
 - Update Retail TOC Interface to 120105, retaining Forever 16001.

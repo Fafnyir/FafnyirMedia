@@ -26,8 +26,6 @@ LSM:Register("font", "- THE BOLD FONT", [[Interface\Addons\FafnyirMedia\fonts\Fa
 LSM:Register("font", "- THE LIGHT FONT", [[Interface\Addons\FafnyirMedia\fonts\Fafnyir-Light.ttf]])
 LSM:Register("font", "- THE MEDIUM FONT", [[Interface\Addons\FafnyirMedia\fonts\Fafnyir-Medium.ttf]])
 LSM:Register("font", "- THE FONT", [[Interface\Addons\FafnyirMedia\fonts\Fafnyir-Regular.ttf]])
-LSM:Register("font", "- Roboto", [[Interface\Addons\FafnyirMedia\fonts\Roboto-Regular.ttf]])
-LSM:Register("font", "- Roboto Bold", [[Interface\Addons\FafnyirMedia\fonts\Roboto-Bold.ttf]])
 
 
 

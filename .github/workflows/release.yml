@@ -140,7 +140,13 @@ jobs:
               "changelogType": "text",
               "displayName": f"Fafnyir Media {os.environ['ADDON_VERSION']}",
               "gameVersionNames": [
+                  "12.0.0",
+                  "12.0.1",
+                  "12.0.5",
+                  "12.0.7",
+                  "12.1.0",
                   "12.1.5",
+                  "12.1.7",
                   "1.60.1",
               ],
               "releaseType": os.environ["CURSEFORGE_RELEASE_TYPE"],
