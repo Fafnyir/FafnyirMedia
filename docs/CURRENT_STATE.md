@@ -28,3 +28,5 @@ Development — 2026-11-01: user replaced the SemiBold test font with Roboto Bol
 Development — 2026-11-01: user removed both Roboto fonts. Removed Regular and Bold registrations, TTF assets, and their dedicated licenses; restored 15 media registrations. Roboto experiments above are historical only. Version remains v1.1.2; offline checks passed.
 
 Release preparation — 2026-12-02: user authorized final v1.1.3 publication with the supplied eight Interface values. Both Roboto test fonts excluded; 15 media registrations retained. CurseForge targets aligned with the TOC. Offline checks passed; no new in-game confirmation.
+
+Release completed — 2026-12-02: final v1.1.3 published from 48bceee. Workflow 46990362560 completed GitHub publication and CurseForge upload, file 9979314. Artifact: FafnyirMedia_v1.1.3_48bceee.zip. Offline validation and clean-checkout packaging passed.
